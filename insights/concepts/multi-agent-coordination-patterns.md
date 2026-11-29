@@ -50,3 +50,5 @@ The through-line across all patterns: "Writes stay single-threaded; additional a
 - [[subagent-architecture]] -- Sub-agent spawn and configuration
 - [[kanban-doctrine]] -- Pull-based work assignment
 - [[agent-factory-production-system]] -- Factory as coordinated system
+- [[vmao-verified-multi-agent-orchestration]] -- Verification inserted at the orchestration layer
+- [[agents-of-chaos-2602.20021]] -- What breaks when coordination boundaries are social rather than syntactic

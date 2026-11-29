@@ -64,3 +64,5 @@ The fan-in, fan-out pattern connects to [[agent-orchestrator-pattern]] and [[mul
 - [[multi-agent-coordination-patterns]] — Coordination across independent agents
 - [[kanban-doctrine]] — Auftragstaktik as agent operating system
 - [[mission-command]] — Command by intent rather than instruction
+- [[sitrep-origin-and-doctrine]] — From WWII radio procedure to the agent session report
+- [[session-report-best-practices]] — Cross-domain evidence for what a shift handoff must contain

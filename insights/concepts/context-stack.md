@@ -73,6 +73,7 @@ Our own Substrate IS a Context Stack. SOUL.md, AGENTS.md, SCHEMA.md, and the kno
 - [[agentic-architecture]] — System design for autonomous agents
 - [[memory-systems]] — Memory architectures supporting agent continuity
 - [[interchangeable-context]] — Ford's revolution as structural parallel
+- [[isenberg-ai-native-orgs-context-layer]] — The company itself as the context layer
 
 - [[context-poisoning-pattern]]
 - [[browser-efficiency-from-gstack]]

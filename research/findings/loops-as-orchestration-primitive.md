@@ -106,3 +106,5 @@ The thread's mot juste is also its warning. A loop with no termination condition
 - [[karpathy-autoresearch]] for an earlier autonomous loop with fixed budgets and NEVER STOP autonomy
 - [[progressive-autonomy]] for graduated trust via capability tiers
 - [[feedback-loop-discipline]] for the nested-loop cadence model this operationalizes
+- [[fable-5-loops-and-memory]] for memory as the outer loop around the inner one
+- [[vmao-verified-multi-agent-orchestration]] for plan-execute-verify-replan as a loop with a proof obligation

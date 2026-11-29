@@ -1624,3 +1624,23 @@ Trigger: operator finished reading the work and requested deep dive for the Subs
 - Ingest digest orphan count 59 by stem mismatch against `research/raw/`; unchanged, since no findings were written. This is a stem test, not graph reachability
 - Navigation: no pages created or removed; INDEX.md and SCHEMA.md unchanged and still accurate at 458 raw / 458 findings / 91 concepts / 2 entities
 - Run note: the job prompt is still the single token "show". Read as a status display plus queue check plus backlink-debt clearance, consistent with the 2026-11-22 through 2026-11-27 runs. Only Related and Cross-References lines changed
+
+## [2026-11-29] no-op + fix | Queue empty; reporting, harness, Cloudflare, and governance clusters wired
+
+- Ingest: 458 raw files scanned, 0 new, 0 changed, 0 SHA drift, HTML excluded 0, no-ingest excluded 0. The `research/raw/` queue is empty, so no synthesis was required
+- Lint: PASSED, 0 errors, 104 warnings (the unchanged pre-existing `research/raw/` fm-missing and fm-title-missing exemptions), 217 info, 1026 files checked
+- Graph audit (562 pages: 458 findings, 91 concepts, 2 entities, 1 decision, 2 guides, 8 specs): zero-inbound pages 21 -> 8 under this run's scan (body wikilinks plus frontmatter related entries). Five of the eight are `specs/` design documents
+- Connectivity fix, fourteen pages given their first inbound references:
+  - reporting cluster: `research/findings/cross-agent-reporting-patterns.md` Related gained `sitrep-origin-and-doctrine` and `session-report-best-practices`. The blackboard recommendation had been written without citing either prior finding
+  - harness and orchestration cluster: `agent-harness-architecture.md` Cross-References gained `domain-specific-agent-harnesses-yc-cohort`; `harness-engineering.md` gained the same; `loops-as-orchestration-primitive.md` gained `fable-5-loops-and-memory` and `vmao-verified-multi-agent-orchestration`; `agent-memory.md` gained `fable-5-loops-and-memory`; `multi-agent-coordination-patterns.md` gained `vmao-verified-multi-agent-orchestration` and `agents-of-chaos-2602.20021`; `agent-security.md` gained `agents-of-chaos-2602.20021`
+  - Cloudflare and deployment cluster: `cloudflare-first-agent-factory.md` gained `kitesurf-agent-browser-cloudflare` and `run-worker-first-asset-misroute-masking`; `browser-automation.md` gained kitesurf; `deployment-governance.md` gained run-worker
+  - context and organization: `context-stack.md` and `agent-native-operations.md` both gained `isenberg-ai-native-orgs-context-layer`, which had listed them as related without a returning edge
+  - literature series: `accelerando-compounding-acceleration.md` gained a Related section linking all five series findings, including the previously orphaned `accelerando-memetic-warfare`
+  - governance: `farewell-to-daos-legitimacy-infrastructure.md` Connections gained `v1-daos-experimentation-critique`; `insights/concepts/constitutional-governance.md` gained its first outbound Related section (bayern, principal-agent-theory, protocol-as-coordination), which also gave `bayern-maneuver-legal-theory` an inbound edge
+  - search lineage: `local-search.md` and `informed-search.md` both gained `search-depth-first-hill-climbing-beam`
+  - curation: `llm-wiki-pattern.md` gained `andreessen-information-diet`
+- Systemic finding, unchanged from 2026-11-27 and 2026-11-28 and still awaiting operator direction: roughly 511 files carry `related:` entries as bare names, which produce no graph edge. This run converted only entries inside the clusters being wired
+- Remaining orphan debt, 8 pages: five `specs/` design documents (cloudflare, lint, query, retro, scan), plus three standalone essays with no natural hub (`buzz-zookooree-infrastructure-assessment-2026-08-12`, `fermi-paradox-solutions-landscape`, `trip-hop-rig-slow-dark-music`). The three formerly unwired concepts (`probe-deeper-pattern`, `roundtrip-workflow`, `single-player-vs-multiplayer`) now have inbound edges from their sibling pages
+- Ingest digest orphan count 59 by stem mismatch against `research/raw/`; unchanged, since no findings were written. This is a stem test, not graph reachability
+- Navigation: no pages created or removed; INDEX.md and SCHEMA.md unchanged and still accurate at 458 raw / 458 findings / 91 concepts / 2 entities
+- Run note: the job prompt is still the single token "show". Read as a status display plus queue check plus backlink-debt clearance, consistent with the 2026-11-22 through 2026-11-28 runs. Only Related, Cross-References, Connections, and one new Related section in constitutional-governance changed

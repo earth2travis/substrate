@@ -78,6 +78,8 @@ The Cloudflare stack enables lights-out operation: edge inference runs without h
 - [[cloudflare-queues-decoupling-layer]] -- Asynchronous batch processing
 - [[cloudflare-email-service-for-agents]] -- Email transport layer
 - [[cloudflare-ai-gateway-observability]] -- Observability and cost control
+- [[kitesurf-agent-browser-cloudflare]] -- The agent-first browser as the stack's sensory organ
+- [[run-worker-first-asset-misroute-masking]] -- A deployment failure mode the stack has already paid for
 
 - [[hermes-agent-platform-analysis]]
 - [[hermes-agent-report]]

@@ -40,3 +40,4 @@ This is the Substrate's first coverage of classical AI search methods. It plants
 - [[kaizen]] — continuous improvement as a hill-climbing stance
 - [[lean-doctrine]] — waste elimination as the objective function
 - [[multi-agent-coordination-patterns]] — explore/exploit at the coordination layer
+- [[search-depth-first-hill-climbing-beam]] — sibling: the MIT 6.034 queue-discipline treatment of the same methods

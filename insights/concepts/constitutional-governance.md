@@ -50,3 +50,9 @@ The most forward-looking piece. The contents of a mind may be governed and acces
 ## Trust Over Time
 
 An agent can cryptographically prove it has been following a constitution for months or years. New agents build trust over time, like credit reports. This creates a verifiable reputation system for autonomous agents.
+
+## Related
+
+- [[bayern-maneuver-legal-theory]] — Zero-member LLCs as legal personhood for autonomous systems
+- [[principal-agent-theory]] — The delegation economics the constitution encodes
+- [[protocol-as-coordination]] — Governance rules as a coordination mechanism

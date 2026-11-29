@@ -37,3 +37,4 @@ This file is the errata-and-extensions layer for [[local-search]]. Its unique co
 - [[harness-engineering]] — the loop that runs the search
 - [[multi-agent-coordination-patterns]] — ACO as stigmergic coordination
 - [[agent-memory]] — tabu list as episodic memory for search
+- [[search-depth-first-hill-climbing-beam]] — sibling: search as one queue loop with swappable insertion rules

@@ -50,3 +50,4 @@ Every deployment, approval, and flag change leaves a trace. When an agent makes 
 - [[agent-native-operations]]: agents as first-class operators
 - [[agent-factory-production-system]]: Toyota-inspired model for agent operations
 - [[kanban-doctrine]]: visualizing and limiting work in progress
+- [[run-worker-first-asset-misroute-masking]]: routing failures that hide behind downstream symptoms

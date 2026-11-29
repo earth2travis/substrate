@@ -83,3 +83,4 @@ The Toyota Chief Engineer (Shusa) held complete product vision without doing det
 - [[lean-software-development]] -- Theoretical foundation
 - [[graph-engineering]] -- The next term in the sequence; harness engineering defended against it
 - [[self-improvement-memory-crsi]] -- Provenance memory for harness evolution across model and benchmark changes
+- [[domain-specific-agent-harnesses-yc-cohort]] -- The vertical harness wave and where the moat sits

@@ -89,6 +89,7 @@ The Context Stack IS the memory architecture. SOUL.md is the identity anchor. Th
 - [[context-compression]] — Anchored compression when the window outgrows the optimum
 - [[context-persistence]] — The three-layer defense against context loss across sessions
 - [[progressive-disclosure]] — Context as architecture: load by need, not by default
+- [[fable-5-loops-and-memory]] — Memory as the outer loop that carries learning across runs
 
 - [[factory-ai-droid-session]]
 - [[ai-sdk-research]]

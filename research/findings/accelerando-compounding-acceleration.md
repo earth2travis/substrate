@@ -46,3 +46,10 @@ No uploads, no takeoff discontinuity (reality at ~70% of the fastest scenario), 
 ## Open Question
 
 Whether the AI R&D multiplier crosses from modest to self-sustaining, and how we would know. The decisive variable is exactly the one without decisive evidence.
+
+## Related
+
+- [[accelerando-minds-as-software]] — Concept 2: mind as copyable pattern
+- [[accelerando-autonomous-economic-actors]] — Concept 3: economic software outruns its governors
+- [[accelerando-memetic-warfare]] — Concept 4: filtering as the organ of selfhood
+- [[accelerando-post-scarcity-ownership]] — Concept 5: ownership migrates off the information layer

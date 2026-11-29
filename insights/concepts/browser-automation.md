@@ -41,3 +41,4 @@ Browser automation dramatically expands agent capability and attack surface. A c
 - [[playwright-analysis]] — Testing framework deep dive
 - [[claude-code-capabilities]] — Agent platform with native browser support
 - [[agent-native-operations]] — Tools designed for AI-human partnership
+- [[kitesurf-agent-browser-cloudflare]] — Agent-first browser economics: 3-7x cheaper than Chromium

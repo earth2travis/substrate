@@ -88,5 +88,6 @@ Toyota's jidoka principle, automation with a human touch, applies directly: when
 - [[server-hardening]]
 - [[prompt-injection-defenses]]
 - [[nvidia-nemoguard-analysis]]
+- [[agents-of-chaos-2602.20021]] -- Live red-team evidence that the vulnerable layer is social
 
 - [[provider-assessment]]

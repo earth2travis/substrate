@@ -59,3 +59,4 @@ Six authors: Sam McCarthy (the poster), Nick Almond, Spencer Graham, Bbeats, Jos
 - [[principal-agent-theory]]: the accountability framework problem the essay identifies (agents about principles)
 - [[proof-of-work]]: credible commitments via mechanism, the staking primitive
 - [[ricardian-contract-agent-economy]]: contracts as legible coordination artifacts, the ancestor of "legible systems of coordination"
+- [[v1-daos-experimentation-critique]]: Cooper's evidentiary challenge and the experimentation void behind the legitimacy argument

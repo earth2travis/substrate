@@ -50,3 +50,4 @@ The `_ingest.py → findings → insights` pipeline is the wiki pattern in produ
 - [[karpathy-llm-knowledge-bases]] — The talk that named the pattern, with the gap analysis
 - [[storm-naacl-2024]] — Multi-perspective question asking: pay upfront in research, query compiled knowledge later
 - [[costorm-emnlp-2024]] — Collaborative curation for unknown unknowns: build understanding, not just output
+- [[andreessen-information-diet]] — Curation architecture: signal-to-noise as an agent design problem
