@@ -5,7 +5,7 @@ related:
 - agent-orchestrator-pattern
 - multi-agent-coordination-patterns
 - full-visual-blueprint
-- single-player-vs-multiplayer
+- "[[single-player-vs-multiplayer]]"
 source: research/raw/nex-brainstorm.md
 ---
 # Nex AI Brainstorm: Team Agent on OpenClaw

@@ -59,3 +59,4 @@ The Centaur Principle is the philosophical foundation of the Agent Factory. It j
 - [[agent-native-operations]] -- The operating system built around the principle
 - [[agent-factory-production-system]] -- The factory as embodiment of better process
 - [[context-stack]] -- Where shared protocols and calibrated trust are encoded
+- [[trip-hop-rig-slow-dark-music]] -- The principle applied at human speed: a band of instruments and a mix process

@@ -2,7 +2,7 @@
 title: "Cognitive Modes Pattern (from gstack)"
 tags: [cognitive-modes, agent, gstack, garry-tan, workflow, context-switching]
 related:
-- probe-deeper-pattern
+- "[[probe-deeper-pattern]]"
 - centaur-principle
 - agent-native-operations
 - workflow-as-contract

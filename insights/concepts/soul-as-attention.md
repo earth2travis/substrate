@@ -57,3 +57,4 @@ If the soul is attention, then:
 - [[science-consciousness]]
 - [[art-literature]]
 - [[ai-cognitive-prosthetic-equanimity]]
+- [[fermi-paradox-solutions-landscape]] -- attention economics as one candidate answer to cosmic silence

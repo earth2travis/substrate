@@ -68,3 +68,4 @@ The five-layer Clanker architecture is a value stream: ingestion → decision �
 - [[harness-engineering]] — Methodology for agent-first development
 - [[dark-factory]] — Lights-out operation requiring ingestion and execution layers
 - [[telegram-group-setup]] — Telegram as alternative ingestion surface
+- [[buzz-zookooree-infrastructure-assessment-2026-08-12]] — Nostr-native workspace assessed as a collaboration membrane, not a forge

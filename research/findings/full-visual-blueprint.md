@@ -5,7 +5,7 @@ related:
 - agent-orchestrator-pattern
 - multi-agent-coordination-patterns
 - nex-brainstorm
-- single-player-vs-multiplayer
+- "[[single-player-vs-multiplayer]]"
 source: research/raw/full-visual-blueprint.md
 ---
 # Full Visual Blueprint

@@ -3,7 +3,7 @@ title: "Anthropic Interviewer: Insights for Us"
 tags: [anthropic, ai-research, context-stack, agent-factory, conscience, partnership]
 related:
 - anthropic-interviewer-81k-study
-- probe-deeper-pattern
+- "[[probe-deeper-pattern]]"
 - agent-native-operations
 - partnership-anatomy
 source: research/raw/anthropic-interviewer-for-us.md

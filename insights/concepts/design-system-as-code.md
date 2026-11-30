@@ -9,7 +9,7 @@ tags:
 related:
 - skills-as-portable-knowledge
 - agent-native-operations
-- roundtrip-workflow
+- "[[roundtrip-workflow]]"
 - workflow-as-contract
 - progressive-autonomy
 - figma-dev-mode-presentation

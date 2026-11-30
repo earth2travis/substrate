@@ -14,7 +14,7 @@ related:
 - harness-engineering
 - loom-overview
 - agent-orchestrator-pattern
-- workspace-isolation
+- "[[workspace-isolation]]"
 ---
 
 

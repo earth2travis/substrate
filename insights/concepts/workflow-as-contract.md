@@ -10,7 +10,7 @@ related:
 - skills-as-portable-knowledge
 - deployment-governance
 - design-system-as-code
-- roundtrip-workflow
+- "[[roundtrip-workflow]]"
 source: research/findings/symphony-service-spec-github-claude.md
 ---
 # Workflow as Contract

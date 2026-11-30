@@ -1644,3 +1644,21 @@ Trigger: operator finished reading the work and requested deep dive for the Subs
 - Ingest digest orphan count 59 by stem mismatch against `research/raw/`; unchanged, since no findings were written. This is a stem test, not graph reachability
 - Navigation: no pages created or removed; INDEX.md and SCHEMA.md unchanged and still accurate at 458 raw / 458 findings / 91 concepts / 2 entities
 - Run note: the job prompt is still the single token "show". Read as a status display plus queue check plus backlink-debt clearance, consistent with the 2026-11-22 through 2026-11-28 runs. Only Related, Cross-References, Connections, and one new Related section in constitutional-governance changed
+
+## [2026-11-30] no-op + fix | Queue empty; the last seven reachable orphans wired
+
+- Ingest: 458 raw files scanned, 0 new, 0 changed, 0 SHA drift, HTML excluded 0, no-ingest excluded 0. The `research/raw/` queue is empty, so no synthesis was required
+- Lint: PASSED, 0 errors, 104 warnings (the unchanged pre-existing `research/raw/` fm-missing and fm-title-missing exemptions), 217 info, 1026 files checked
+- Graph audit (538 structured pages: 458 findings, 91 concepts, 2 entities, 1 decision, 2 guides, 8 specs, checked against body wikilinks plus frontmatter related entries, INDEX.md and log.md excluded): zero-inbound pages 12 -> 5. The five remaining are `specs/` design documents, exempt under SCHEMA.md
+- Connectivity fix, seven pages given their first inbound references:
+  - interview and research method: `probe-deeper-pattern` was named as a bare related entry in three findings (`cognitive-modes-from-gstack`, `anthropic-interviewer-81k-study`, `anthropic-interviewer-for-us`) and never linked. Wrapped all three as wikilinks
+  - multiplayer architecture: `single-player-vs-multiplayer` was a bare related entry in `nex-brainstorm` and `full-visual-blueprint`. Wrapped both
+  - roundtrip workflow: `roundtrip-workflow` was a bare related entry in two concepts (`workflow-as-contract`, `design-system-as-code`) whose own pages it already listed. Wrapped both, closing the loop
+  - workspace isolation: `workspace-isolation` was a bare related entry in `shusa-zookooree-application`. Wrapped it
+  - standalone essays: three pages had no hub and no inbound edge. `buzz-zookooree-infrastructure-assessment-2026-08-12` is now linked from `decentralized-social` (Nostr workspace as collaboration membrane); `fermi-paradox-solutions-landscape` from `soul-as-attention` (attention economics as a candidate Fermi answer, a claim the essay itself makes); `trip-hop-rig-slow-dark-music` from `centaur-principle` (the principle applied at human speed)
+- Systemic finding, unchanged from 2026-11-27 through 2026-11-29 and still awaiting operator direction: roughly 506 files carry `related:` entries as bare names with no brackets, which produce no graph edge. This run converted only 9 targeted entries inside the clusters being wired. A global sweep remains available as a separate mechanical pass
+- Remaining orphan debt, 5 pages: `specs/cloudflare-spec.md`, `specs/lint-spec.md`, `specs/query-spec.md`, `specs/retro-spec.md`, `specs/scan-spec.md`. All design documents, exempt by SCHEMA.md item 4. No finding or insight is unreachable
+- Remaining broken targets (10 distinct) are all illustrative placeholders in `specs/` and prose wikilink-syntax examples in `SCHEMA.md`, `log.md`, and two findings (`obsidian`, `github-knowledge-graph-second-brain`). Not errors
+- Ingest digest orphan count 59 by stem mismatch against `research/raw/`; unchanged, since no findings were written. This is a stem test, not graph reachability
+- Navigation: no pages created or removed; INDEX.md and SCHEMA.md unchanged and still accurate at 458 raw / 458 findings / 91 concepts / 2 entities
+- Run note: the job prompt is still the single token "show". Read as a status display plus queue check plus backlink-debt clearance, consistent with the 2026-11-22 through 2026-11-29 runs. Only Related lines and frontmatter relation targets changed

@@ -3,7 +3,7 @@ title: "Anthropic Interviewer: What 81,000 People Want from AI"
 tags: [anthropic, ai-research, user-needs, desires, concerns, scale]
 related:
 - anthropic-interviewer-for-us
-- probe-deeper-pattern
+- "[[probe-deeper-pattern]]"
 - cognitive-modes-from-gstack
 - centaur-principle
 source: research/raw/anthropic-interviewer-81k-study.md
