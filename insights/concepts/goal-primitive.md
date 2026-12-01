@@ -2,18 +2,18 @@
 title: "The /goal Primitive: Command by Intent for Coding Agents"
 tags: [concept, goal, primitive, intent, codex, claude-code, hermes, agent-native, orchestration, mission-command, auftragstaktik, delegation]
 related:
-  - goal-primitive-three-implementations
-  - mission-command
-  - mission-execution-chain
-  - principal-agent-theory
-  - kanban-doctrine
-  - agent-orchestrator-pattern
-  - subagent-architecture
-  - agent-platform-ecosystem
-  - ai-composable-primitives
-  - progressive-autonomy
-  - centaur-principle
-  - workflow-as-contract
+  - [[goal-primitive-three-implementations]]
+  - [[mission-command]]
+  - [[mission-execution-chain]]
+  - [[principal-agent-theory]]
+  - [[kanban-doctrine]]
+  - [[agent-orchestrator-pattern]]
+  - [[subagent-architecture]]
+  - [[agent-platform-ecosystem]]
+  - [[ai-composable-primitives]]
+  - [[progressive-autonomy]]
+  - [[centaur-principle]]
+  - [[workflow-as-contract]]
 source: research/findings/goal-primitive-three-implementations.md
 created: 2026-05-15
 updated: 2026-05-15

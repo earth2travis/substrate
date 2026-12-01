@@ -2,16 +2,16 @@
 title: "Management by Objectives: The Incomplete Contract for Delegated Execution"
 tags: [concept, MBO, drucker, principal-agent, delegation, mission-command, objectives, OKR, taylorism, alignment, autonomy]
 related:
-  - principal-agent-theory
-  - mission-command
-  - kanban-doctrine
-  - mission-in-business
-  - opord-mission-command-synthesis
-  - progressive-autonomy
-  - centaur-principle
-  - decision-provenance
-  - context-compression
-  - protocol-as-coordination
+  - [[principal-agent-theory]]
+  - [[mission-command]]
+  - [[kanban-doctrine]]
+  - [[mission-in-business]]
+  - [[opord-mission-command-synthesis]]
+  - [[progressive-autonomy]]
+  - [[centaur-principle]]
+  - [[decision-provenance]]
+  - [[context-compression]]
+  - [[protocol-as-coordination]]
 source: research/findings/drucker-management-by-objectives-deep-dive.md
 created: 2026-05-15
 updated: 2026-05-15

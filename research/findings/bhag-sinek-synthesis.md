@@ -2,15 +2,15 @@
 title: "BHAG and Golden Circle Synthesis: Intent as the Upstream Layer"
 tags: [BHAG, sinek, golden-circle, intent, OKR, MBO, mission-command, strategy, findings, synthesis]
 related:
-  - collins-porras-bhag-mechanics
-  - sinek-golden-circle
-  - mission-in-business
-  - mission-command
-  - nasa-mission-model
-  - opord-mission-command-synthesis
-  - principal-agent-theory
-  - kanban-doctrine
-  - progressive-autonomy
+  - [[collins-porras-bhag-mechanics]]
+  - [[sinek-golden-circle]]
+  - [[mission-in-business]]
+  - [[mission-command]]
+  - [[nasa-mission-model]]
+  - [[opord-mission-command-synthesis]]
+  - [[principal-agent-theory]]
+  - [[kanban-doctrine]]
+  - [[progressive-autonomy]]
 source: research/raw/bhag-sinek-synthesis.md
 ---
 

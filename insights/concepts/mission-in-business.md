@@ -2,14 +2,14 @@
 title: "Mission in Business Context"
 tags: [mission, business, management, purpose, MBO, OKR, collins, porras, drucker, sinek, corporate, strategy, concept]
 related:
-  - mission-arc
-  - mission-command
-  - principal-agent-theory
-  - kanban-doctrine
-  - opord-mission-command-synthesis
-  - progressive-autonomy
-  - intelligence-graph-organization
-  - intent-architecture
+  - [[mission-arc]]
+  - [[mission-command]]
+  - [[principal-agent-theory]]
+  - [[kanban-doctrine]]
+  - [[opord-mission-command-synthesis]]
+  - [[progressive-autonomy]]
+  - [[intelligence-graph-organization]]
+  - [[intent-architecture]]
   - [[collins-porras-bhag-mechanics]]
   - [[sinek-golden-circle]]
   - [[bhag-sinek-synthesis]]

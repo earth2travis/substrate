@@ -3,16 +3,16 @@ title: "Grove's OKRs: From Intel iMBOs to the Intent Architecture of Modern Orga
 date: 2026-05-15
 tags: [OKR, Grove, Intel, MBO, Doerr, Google, mission-command, intent, cascade-problem, high-output-management, goal-setting, measurement, business]
 related:
-  - mission-in-business
-  - opord-mission-command-synthesis
-  - mission-command
-  - mission-arc
-  - principal-agent-theory
-  - kanban-doctrine
-  - nasa-mission-model
-  - progressive-autonomy
-  - centaur-principle
-  - institutional-ai-redesign
+  - [[mission-in-business]]
+  - [[opord-mission-command-synthesis]]
+  - [[mission-command]]
+  - [[mission-arc]]
+  - [[principal-agent-theory]]
+  - [[kanban-doctrine]]
+  - [[nasa-mission-model]]
+  - [[progressive-autonomy]]
+  - [[centaur-principle]]
+  - [[institutional-ai-redesign]]
 source: research/raw/grove-okrs-intel-high-output-management.md
 ---
 

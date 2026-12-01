@@ -2,15 +2,15 @@
 title: "Integration Day: The Concierge Agent Onboarding Frame"
 tags: [agent, onboarding, integration, zookooree, nasa, dark-factory, auftragstaktik, jidoka, kaizen, harness-engineering, shusa, cyberpunk]
 related:
-- dark-factory
-- harness-engineering
-- chief-engineer-system
-- mission-command
-- kaizen
-- agent-native-operations
-- centaur-principle
-- skills-as-portable-knowledge
-- context-stack
+- [[dark-factory]]
+- [[harness-engineering]]
+- [[chief-engineer-system]]
+- [[mission-command]]
+- [[kaizen]]
+- [[agent-native-operations]]
+- [[centaur-principle]]
+- [[skills-as-portable-knowledge]]
+- [[context-stack]]
 source: research/raw/integration-day-onboarding-frame.md
 ---
 # Integration Day: The Concierge Agent Onboarding Frame

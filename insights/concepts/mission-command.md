@@ -2,21 +2,21 @@
 title: "Mission Command"
 tags: [concept, mission-command, auftragstaktik, decentralization, autonomy, intent]
 related:
-- intelligence-graph-organization
+- [[intelligence-graph-organization]]
 - [[creative-partnership]]
-- protocol-as-coordination
-- progressive-autonomy
-- kanban-doctrine
-- microsolidarity-five-scales
-- block-hierarchy-to-intelligence
-- auftragstaktik-mission-command
-- etymology-of-mission
-- us-military-mission-standardization
-- opord-format-deep-dive
-- mission-command-philosophy-deep-dive
-- opord-mission-command-synthesis
-- nasa-mission-model
-- management-by-objectives
+- [[protocol-as-coordination]]
+- [[progressive-autonomy]]
+- [[kanban-doctrine]]
+- [[microsolidarity-five-scales]]
+- [[block-hierarchy-to-intelligence]]
+- [[auftragstaktik-mission-command]]
+- [[etymology-of-mission]]
+- [[us-military-mission-standardization]]
+- [[opord-format-deep-dive]]
+- [[mission-command-philosophy-deep-dive]]
+- [[opord-mission-command-synthesis]]
+- [[nasa-mission-model]]
+- [[management-by-objectives]]
 source: insights/concepts/mission-command.md
 ---
 # Mission Command

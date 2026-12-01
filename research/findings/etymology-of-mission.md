@@ -2,11 +2,11 @@
 title: "The Etymology of Mission: From Religious Dispatch to Military Command"
 tags: [mission, etymology, auftragstaktik, military, command, purpose, prussian, agent-systems]
 related:
-- auftragstaktik-mission-command
-- mission-command
-- progressive-autonomy
-- workflow-as-contract
-- agent-native-operations
+- [[auftragstaktik-mission-command]]
+- [[mission-command]]
+- [[progressive-autonomy]]
+- [[workflow-as-contract]]
+- [[agent-native-operations]]
 source: research/raw/etymology-of-mission.md
 ---
 

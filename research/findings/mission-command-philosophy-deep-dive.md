@@ -2,12 +2,12 @@
 title: "Mission Command Philosophy Deep Dive: Doctrine, History, and the Intent Problem"
 tags: [mission-command, ADP-6-0, auftragstaktik, doctrine, US-Army, IDF, Desert-Storm, Iraq-2003, Afghanistan, network-centric-warfare, drone-swarm, commanders-intent, Don-Vandergriff, Martin-van-Creveld, Stephen-Bungay, intent-problem]
 related:
-- us-military-mission-standardization
-- auftragstaktik-mission-command
-- mission-command
-- etymology-of-mission
-- alternative-organizational-structures
-- jack-dorsey-from-hierarchy-to-intelligence
+- [[us-military-mission-standardization]]
+- [[auftragstaktik-mission-command]]
+- [[mission-command]]
+- [[etymology-of-mission]]
+- [[alternative-organizational-structures]]
+- [[jack-dorsey-from-hierarchy-to-intelligence]]
 source: research/raw/mission-command-philosophy-deep-dive.md
 ---
 

@@ -2,17 +2,17 @@
 title: "Intent Architecture: Why and BHAG as the Upstream Layer"
 tags: [concept, intent, BHAG, sinek, golden-circle, collins, porras, mission-command, OKR, MBO, strategy, purpose, agent-native]
 related:
-  - mission-command
-  - mission-in-business
-  - mission-arc
-  - principal-agent-theory
-  - kanban-doctrine
-  - nasa-mission-model
-  - opord-mission-command-synthesis
-  - progressive-autonomy
-  - centaur-principle
-  - objectives-and-key-results
-  - management-by-objectives
+  - [[mission-command]]
+  - [[mission-in-business]]
+  - [[mission-arc]]
+  - [[principal-agent-theory]]
+  - [[kanban-doctrine]]
+  - [[nasa-mission-model]]
+  - [[opord-mission-command-synthesis]]
+  - [[progressive-autonomy]]
+  - [[centaur-principle]]
+  - [[objectives-and-key-results]]
+  - [[management-by-objectives]]
 source: research/findings/bhag-sinek-synthesis.md
 ---
 

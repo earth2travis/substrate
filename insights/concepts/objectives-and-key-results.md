@@ -3,17 +3,17 @@ title: "Objectives and Key Results (OKR): The Civilian Intent Architecture"
 date: 2026-05-15
 tags: [concept, OKR, intent, mission-command, management, measurement, goal-setting, agent-native, principal-agent, auftragstaktik]
 related:
-  - mission-command
-  - mission-in-business
-  - mission-arc
-  - principal-agent-theory
-  - kanban-doctrine
-  - opord-mission-command-synthesis
-  - nasa-mission-model
-  - progressive-autonomy
-  - centaur-principle
-  - institutional-ai-redesign
-  - intent-architecture
+  - [[mission-command]]
+  - [[mission-in-business]]
+  - [[mission-arc]]
+  - [[principal-agent-theory]]
+  - [[kanban-doctrine]]
+  - [[opord-mission-command-synthesis]]
+  - [[nasa-mission-model]]
+  - [[progressive-autonomy]]
+  - [[centaur-principle]]
+  - [[institutional-ai-redesign]]
+  - [[intent-architecture]]
 source: research/findings/grove-okrs-intent-architecture.md
 ---
 

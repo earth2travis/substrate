@@ -3,16 +3,16 @@ title: "OPORD-Mission Command Synthesis: The Intent Architecture Framework"
 date: 2026-05-15
 tags: [OPORD, mission-command, auftragstaktik, organizational-theory, intent-based-leadership, synthesis, MBO, OKR, kanban, sensemaking, cascade-problem, paragraph-2-test, weick, drucker, marquet, david-anderson]
 related:
-  - auftragstaktik-mission-command
-  - us-military-mission-standardization
-  - etymology-of-mission
-  - block-hierarchy-to-intelligence
-  - microsolidarity-five-scales
-  - kanban
-  - hermes-kanban-deep-dive
-  - alternative-organizational-structures
-  - github-issues-best-practices
-  - agentic-systems-synthesis
+  - [[auftragstaktik-mission-command]]
+  - [[us-military-mission-standardization]]
+  - [[etymology-of-mission]]
+  - [[block-hierarchy-to-intelligence]]
+  - [[microsolidarity-five-scales]]
+  - [[kanban]]
+  - [[hermes-kanban-deep-dive]]
+  - [[alternative-organizational-structures]]
+  - [[github-issues-best-practices]]
+  - [[agentic-systems-synthesis]]
 source: research/raw/opord-mission-command-synthesis.md
 ---
 

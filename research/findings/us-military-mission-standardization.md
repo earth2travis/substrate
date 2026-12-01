@@ -2,11 +2,11 @@
 title: "US Military Mission Standardization: OPORD Format and Mission Command Doctrine"
 tags: [OPORD, mission-command, doctrine, US-military, format, auftragstaktik, ADP-6-0, five-paragraph-order, WARNO, FRAGORD]
 related:
-- etymology-of-mission
-- auftragstaktik-mission-command
-- mission-command
-- workflow-as-contract
-- progressive-autonomy
+- [[etymology-of-mission]]
+- [[auftragstaktik-mission-command]]
+- [[mission-command]]
+- [[workflow-as-contract]]
+- [[progressive-autonomy]]
 source: research/raw/us-military-mission-standardization.md
 ---
 

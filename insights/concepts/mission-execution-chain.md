@@ -2,21 +2,21 @@
 title: "Mission → Objectives → Projects → Tasks → Execution: The Five-Domain Chain"
 tags: [concept, mission, intent, cascade, handoff, objectives, OKR, MBO, BHAG, agent-native, synthesis, execution, delegation]
 related:
-  - mission-arc
-  - mission-command
-  - management-by-objectives
-  - objectives-and-key-results
-  - intent-architecture
-  - principal-agent-theory
-  - kanban-doctrine
-  - opord-mission-command-synthesis
-  - nasa-mission-model
-  - diplomatic-mission
-  - mission-in-business
-  - progressive-autonomy
-  - workflow-as-contract
-  - centaur-principle
-  - protocol-as-coordination
+  - [[mission-arc]]
+  - [[mission-command]]
+  - [[management-by-objectives]]
+  - [[objectives-and-key-results]]
+  - [[intent-architecture]]
+  - [[principal-agent-theory]]
+  - [[kanban-doctrine]]
+  - [[opord-mission-command-synthesis]]
+  - [[nasa-mission-model]]
+  - [[diplomatic-mission]]
+  - [[mission-in-business]]
+  - [[progressive-autonomy]]
+  - [[workflow-as-contract]]
+  - [[centaur-principle]]
+  - [[protocol-as-coordination]]
 source: research/findings/mission-in-business.md, research/findings/nasa-mission-model.md, research/findings/opord-mission-command-synthesis.md, research/findings/grove-okrs-intent-architecture.md, research/findings/drucker-management-by-objectives-deep-dive.md, research/findings/bhag-sinek-synthesis.md
 ingested: 2026-05-15
 ---
