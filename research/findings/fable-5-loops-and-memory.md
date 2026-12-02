@@ -9,15 +9,15 @@ tags:
   - experiment
   - anthropic
 related:
-  - goal-primitive
-  - harness-engineering
-  - karpathy-autoresearch
-  - agent-memory
-  - subagent-architecture
-  - centaur-principle
-  - feedback-loop-discipline
-  - per-run-learning
-  - synthesis-over-retrieval
+  - [[goal-primitive]]
+  - [[harness-engineering]]
+  - [[karpathy-autoresearch]]
+  - [[agent-memory]]
+  - [[subagent-architecture]]
+  - [[centaur-principle]]
+  - [[feedback-loop-discipline]]
+  - [[per-run-learning]]
+  - [[synthesis-over-retrieval]]
 source: research/raw/2026-06-10-designing-loops-with-fable-5.md
 ingested: 2026-06-10
 ---

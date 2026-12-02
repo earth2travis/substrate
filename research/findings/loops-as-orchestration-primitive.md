@@ -12,16 +12,16 @@ tags:
   - cost-control
   - guardrails
 related:
-  - goal-primitive
-  - goal-primitive-three-implementations
-  - agent-orchestrator-pattern
-  - agentic-architecture
-  - harness-engineering
-  - skills-as-portable-knowledge
-  - automation-leverage
-  - karpathy-autoresearch
-  - progressive-autonomy
-  - feedback-loop-discipline
+  - [[goal-primitive]]
+  - [[goal-primitive-three-implementations]]
+  - [[agent-orchestrator-pattern]]
+  - [[agentic-architecture]]
+  - [[harness-engineering]]
+  - [[skills-as-portable-knowledge]]
+  - [[automation-leverage]]
+  - [[karpathy-autoresearch]]
+  - [[progressive-autonomy]]
+  - [[feedback-loop-discipline]]
 source: research/raw/loops-x-conversation-june-2026.md
 ingested: 2026-06-30
 ---

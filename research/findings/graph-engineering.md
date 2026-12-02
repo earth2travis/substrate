@@ -2,14 +2,14 @@
 title: "Graph Engineering: A Joke That Became a Discipline"
 tags: [finding, ai-agents, orchestration, harness-engineering, terminology, multi-agent]
 related:
-- harness-engineering
-- agent-orchestrator-pattern
-- agent-harness-architecture
-- workflow-as-contract
-- agent-architectures
-- knowledge-graphs-as-agent-memory-substrate
-- loops-as-orchestration-primitive
-- openclaw
+- [[harness-engineering]]
+- [[agent-orchestrator-pattern]]
+- [[agent-harness-architecture]]
+- [[workflow-as-contract]]
+- [[agent-architectures]]
+- [[knowledge-graphs-as-agent-memory-substrate]]
+- [[loops-as-orchestration-primitive]]
+- [[openclaw]]
 source: research/raw/graph-engineering.md
 ingested: 2026-11-23
 ---

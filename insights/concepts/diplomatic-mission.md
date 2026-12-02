@@ -2,15 +2,16 @@
 title: "Diplomatic Missions: From Roman Legatio to the Vienna Convention"
 tags: [mission, diplomacy, legatio, Vienna, ambassador, embassy, international_relations, history, principal-agent]
 related:
-  - mission-arc
-  - etymology-of-mission
-  - agent-native-operations
-  - protocol-as-coordination
-  - workflow-as-contract
-  - principal-agent-theory
+  - [[mission-arc]]
+  - [[etymology-of-mission]]
+  - [[agent-native-operations]]
+  - [[protocol-as-coordination]]
+  - [[workflow-as-contract]]
+  - [[principal-agent-theory]]
+  - [[origin-of-diplomatic-missions]]
 source: research/findings/origin-of-diplomatic-missions.md
 created: 2026-05-15
-updated: 2026-05-15
+updated: 2026-12-02
 ---
 
 # Diplomatic Missions: From Roman Legatio to the Vienna Convention

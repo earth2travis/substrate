@@ -2,14 +2,14 @@
 title: "Hermes Agent: Secure Multi-Provider Agent Platform"
 tags: [concept, agent, platform, open-source, nous, infrastructure]
 related:
-- openclaw
-- the-openclaw-lesson
-- nous-research
-- llm-wiki-pattern
-- codex
-- agent-native-operations
-- context-stack
-- agent-memory
+- [[openclaw]]
+- [[the-openclaw-lesson]]
+- [[nous-research]]
+- [[llm-wiki-pattern]]
+- [[codex]]
+- [[agent-native-operations]]
+- [[context-stack]]
+- [[agent-memory]]
 source: research/findings/hermes-agent.md
 ---
 

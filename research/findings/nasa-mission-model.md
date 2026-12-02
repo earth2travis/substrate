@@ -11,12 +11,12 @@ tags:
   - hierarchy
   - purpose
 related:
-  - mission-command
-  - auftragstaktik-mission-command
-  - kanban-doctrine
-  - institutional-ai-redesign
-  - centaur-principle
-  - chief-of-staff-model
+  - [[mission-command]]
+  - [[auftragstaktik-mission-command]]
+  - [[kanban-doctrine]]
+  - [[institutional-ai-redesign]]
+  - [[centaur-principle]]
+  - [[chief-of-staff-model]]
 source: research/raw/nasa-npr-7120-5f-overview.md, research/raw/nasa-discovery-program.md, research/raw/nasa-new-frontiers-program.md, research/raw/nasa-mars-exploration-program.md, research/raw/nasa-planetary-science-programs-overview.md, research/raw/nasa-mission-taxonomy.md
 ---
 

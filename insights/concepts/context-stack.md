@@ -8,18 +8,18 @@ tags:
 - conscience
 - standardization
 related:
-- agent-identity
-- agent-memory
-- agent-native-operations
-- conscience
-- rag-vs-wiki
-- agentic-architecture
-- memory-systems
-- interchangeable-context
-- the-openclaw-lesson
-- context-poisoning-pattern
-- memory-is-context-not-storage-obsidian-analysis
-- mempalace-spatial-scoping-for-context-stack
+- [[agent-identity]]
+- [[agent-memory]]
+- [[agent-native-operations]]
+- [[conscience]]
+- [[rag-vs-wiki]]
+- [[agentic-architecture]]
+- [[memory-systems]]
+- [[interchangeable-context]]
+- [[the-openclaw-lesson]]
+- [[context-poisoning-pattern]]
+- [[memory-is-context-not-storage-obsidian-analysis]]
+- [[mempalace-spatial-scoping-for-context-stack]]
 source: research/findings/the-context-stack-spec.md
 ---
 

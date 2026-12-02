@@ -2,14 +2,14 @@
 title: "Self-Improvement Memory: Carrying Provenance Across a Model or Benchmark Change"
 tags: [finding, recursive-self-improvement, harness-engineering, provenance, memory, ai-agents]
 related:
-- harness-engineering
-- agent-harness-architecture
-- rsi-anthropic-openai-deep-dive
-- rsi-survey-autonomy-levels-deep-dive
-- dream-rsi-replay-simulator-deep-dive
-- openai-harness-engineering
-- knowledge-graphs-as-agent-memory-substrate
-- hermes-self-evolution
+- [[harness-engineering]]
+- [[agent-harness-architecture]]
+- [[rsi-anthropic-openai-deep-dive]]
+- [[rsi-survey-autonomy-levels-deep-dive]]
+- [[dream-rsi-replay-simulator-deep-dive]]
+- [[openai-harness-engineering]]
+- [[knowledge-graphs-as-agent-memory-substrate]]
+- [[hermes-self-evolution]]
 source: research/raw/self-improvement-memory-crsi.md
 ingested: 2026-11-23
 ---

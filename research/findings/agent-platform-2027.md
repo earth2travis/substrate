@@ -2,14 +2,14 @@
 title: "Agent Platform 2027: Suh's Unpublished Blueprint for the Agent Operating System"
 tags: [finding, ai-agents, agent-platform, orchestration, durability, competitive-intelligence]
 related:
-- agent-platform-ecosystem
-- agent-harness-architecture
-- subagent-architecture
-- workflow-as-contract
-- agent-tool-permissions
-- runwork-ai-deep-dive
-- jev-system-one-models
-- graph-engineering
+- [[agent-platform-ecosystem]]
+- [[agent-harness-architecture]]
+- [[subagent-architecture]]
+- [[workflow-as-contract]]
+- [[agent-tool-permissions]]
+- [[runwork-ai-deep-dive]]
+- [[jev-system-one-models]]
+- [[graph-engineering]]
 source: research/raw/agent-platform-2027.md
 ingested: 2026-11-23
 ---

@@ -5,12 +5,12 @@ related:
   - openai-codex-goal-command
   - anthropic-claude-code-goal-command
   - hermes-agent-goal-command
-  - agent-platform-ecosystem
-  - subagent-architecture
-  - ai-composable-primitives
-  - agent-orchestrator-pattern
-  - mission-execution-chain
-  - kanban-doctrine
+  - [[agent-platform-ecosystem]]
+  - [[subagent-architecture]]
+  - [[ai-composable-primitives]]
+  - [[agent-orchestrator-pattern]]
+  - [[mission-execution-chain]]
+  - [[kanban-doctrine]]
 source: research/raw/openai-codex-goal-command.md, research/raw/anthropic-claude-code-goal-command.md, research/raw/hermes-agent-goal-command.md
 ingested: 2026-05-15
 ---
