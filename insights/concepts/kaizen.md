@@ -2,14 +2,14 @@
 title: "Kaizen: Continuous Improvement as Operating Principle"
 tags: [concept, lean, tps, operations, culture, manufacturing]
 related:
-- lean-doctrine
-- toyota-production-system
-- taiichi-ohno
-- pdca-cycle
-- just-in-time
-- jidoka
-- dark-factory
-- agent-native-operations
+- [[lean-doctrine]]
+- [[toyota-production-system]]
+- [[taiichi-ohno]]
+- [[pdca-cycle]]
+- [[just-in-time]]
+- [[jidoka]]
+- [[dark-factory]]
+- [[agent-native-operations]]
 source: research/findings/kaizen.md
 ---
 

@@ -9,12 +9,12 @@ tags:
 - toyota
 - dark-factory
 related:
-- chief-engineer-system
-- agent-factory-production-system
-- toyota-production-system
-- lean-doctrine
-- dark-factory
-- harness-engineering
+- [[chief-engineer-system]]
+- [[agent-factory-production-system]]
+- [[toyota-production-system]]
+- [[lean-doctrine]]
+- [[dark-factory]]
+- [[harness-engineering]]
 source: Analysis compiled 2026-04-11
 ---
 

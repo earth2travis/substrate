@@ -2,11 +2,11 @@
 title: "Lean Startup"
 tags: [startup, product, validation, lean, experimentation]
 related:
-- lean-production
-- lean-software-development
-- seven-software-wastes
-- kaizen
-- just-in-time
+- [[lean-production]]
+- [[lean-software-development]]
+- [[seven-software-wastes]]
+- [[kaizen]]
+- [[just-in-time]]
 source: research/raw/lean-startup.md
 ---
 # Lean Startup

@@ -8,13 +8,13 @@ tags:
 - shusa
 - product-development
 related:
-- toyota-production-system
-- chief-engineer-system
-- agent-factory-production-system
-- kaizen
-- shusa-zookooree-application
-- agent-orchestrator-pattern
-- workspace-isolation
+- [[toyota-production-system]]
+- [[chief-engineer-system]]
+- [[agent-factory-production-system]]
+- [[kaizen]]
+- [[shusa-zookooree-application]]
+- [[agent-orchestrator-pattern]]
+- [[workspace-isolation]]
 ---
 
 

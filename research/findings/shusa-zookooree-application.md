@@ -8,12 +8,12 @@ tags:
 - lean
 - leadership
 related:
-- shusa-chief-engineer
-- agent-factory-production-system
-- toyota-production-system
-- harness-engineering
-- loom-overview
-- agent-orchestrator-pattern
+- [[shusa-chief-engineer]]
+- [[agent-factory-production-system]]
+- [[toyota-production-system]]
+- [[harness-engineering]]
+- [[loom-overview]]
+- [[agent-orchestrator-pattern]]
 - "[[workspace-isolation]]"
 ---
 
