@@ -2,16 +2,16 @@
 title: "Principal-Agent Theory: The Economics of Delegation"
 tags: [concept, agency_theory, mechanism_design, economics, crypto, AI, alignment, governance, delegation]
 related:
-  - diplomatic-mission
-  - crypto-as-agent-infrastructure
-  - agent-native-operations
-  - mission-arc
-  - kanban-doctrine
-  - progressive-autonomy
-  - decision-provenance
-  - centaur-principle
-  - protocol-as-coordination
-  - management-by-objectives
+  - [[diplomatic-mission]]
+  - [[crypto-as-agent-infrastructure]]
+  - [[agent-native-operations]]
+  - [[mission-arc]]
+  - [[kanban-doctrine]]
+  - [[progressive-autonomy]]
+  - [[decision-provenance]]
+  - [[centaur-principle]]
+  - [[protocol-as-coordination]]
+  - [[management-by-objectives]]
 source: research/findings/principal-agent-theory.md
 created: 2026-05-15
 updated: 2026-05-15

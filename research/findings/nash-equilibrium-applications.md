@@ -2,10 +2,10 @@
 title: "Nash Equilibrium in Economics, Biology, and Multi-Agent AI"
 tags: [finding, game-theory, economics, biology, ai, multi-agent]
 related:
-- nash-equilibrium-foundations
-- nash-equilibrium-refinements-complexity
-- multi-agent-coordination-patterns
-- minimax-beyond-game-theory
+- [[nash-equilibrium-foundations]]
+- [[nash-equilibrium-refinements-complexity]]
+- [[multi-agent-coordination-patterns]]
+- [[minimax-beyond-game-theory]]
 source: research/raw/nash-equilibrium.md
 ingested: 2026-11-16
 ---

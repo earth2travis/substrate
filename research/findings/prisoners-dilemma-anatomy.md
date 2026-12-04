@@ -2,9 +2,9 @@
 title: "The Prisoner's Dilemma: Anatomy of the Game Where Rational and Good Diverge"
 tags: [finding, game-theory, cooperation, coordination, mechanism-design, economics]
 related:
-- principal-agent-theory
-- protocol-as-coordination
-- multi-agent-coordination-patterns
+- [[principal-agent-theory]]
+- [[protocol-as-coordination]]
+- [[multi-agent-coordination-patterns]]
 source: research/raw/prisoners-dilemma-anatomy.md
 ingested: 2026-09-10
 ---

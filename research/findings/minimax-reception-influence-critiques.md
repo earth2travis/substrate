@@ -2,9 +2,9 @@
 title: "Minimax Theorem: Reception, Influence, and Critiques"
 tags: [finding, game-theory, economics, history, critique, ai]
 related:
-- prisoners-dilemma-anatomy
-- prisoners-dilemma-psychology-coordination
-- iterated-prisoners-dilemma-axelrod-tournaments
+- [[prisoners-dilemma-anatomy]]
+- [[prisoners-dilemma-psychology-coordination]]
+- [[iterated-prisoners-dilemma-axelrod-tournaments]]
 source: research/raw/minimax-reception-influence-critiques.md
 ingested: 2026-11-15
 ---

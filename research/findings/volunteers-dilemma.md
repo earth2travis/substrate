@@ -2,13 +2,13 @@
 title: "The Volunteer's Dilemma: One Volunteer, n-1 Free Riders"
 tags: [finding, game-theory, collective-action, coordination, public-goods, psychology]
 related:
-- prisoners-dilemma-anatomy
-- prisoners-dilemma-psychology-coordination
-- poundstone-prisoners-dilemma-quotations
-- largest-number-game-all-pay-auctions
-- principal-agent-theory
-- protocols-coordination-institutional-design
-- multi-agent-coordination-patterns
+- [[prisoners-dilemma-anatomy]]
+- [[prisoners-dilemma-psychology-coordination]]
+- [[poundstone-prisoners-dilemma-quotations]]
+- [[largest-number-game-all-pay-auctions]]
+- [[principal-agent-theory]]
+- [[protocols-coordination-institutional-design]]
+- [[multi-agent-coordination-patterns]]
 source: research/raw/volunteers-dilemma.md
 ingested: 2026-11-23
 ---

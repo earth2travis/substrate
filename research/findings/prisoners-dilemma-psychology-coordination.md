@@ -2,9 +2,9 @@
 title: "The Human Player: Psychology, Framing, and Institutions in the Prisoner's Dilemma"
 tags: [finding, game-theory, psychology, cooperation, institutions, governance, framing]
 related:
-- multi-agent-coordination-patterns
-- principal-agent-theory
-- protocol-as-coordination
+- [[multi-agent-coordination-patterns]]
+- [[principal-agent-theory]]
+- [[protocol-as-coordination]]
 source: research/raw/prisoners-dilemma-psychology-coordination.md
 ingested: 2026-09-10
 ---

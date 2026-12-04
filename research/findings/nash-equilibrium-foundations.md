@@ -2,10 +2,10 @@
 title: "Nash Equilibrium: Foundations, Proof, and the von Neumann Dismissal"
 tags: [finding, game-theory, economics, history, mathematics]
 related:
-- minimax-theorem-statement-proofs
-- minimax-theorem-history
-- prisoners-dilemma-anatomy
-- multi-agent-coordination-patterns
+- [[minimax-theorem-statement-proofs]]
+- [[minimax-theorem-history]]
+- [[prisoners-dilemma-anatomy]]
+- [[multi-agent-coordination-patterns]]
 source: research/raw/nash-equilibrium.md
 ingested: 2026-11-16
 ---

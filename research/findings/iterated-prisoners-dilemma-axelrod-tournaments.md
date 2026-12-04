@@ -2,9 +2,9 @@
 title: "Axelrod's Tournaments and the Fragile Victory of Tit for Tat"
 tags: [finding, game-theory, cooperation, evolution, strategy, multi-agent]
 related:
-- multi-agent-coordination-patterns
-- protocol-as-coordination
-- principal-agent-theory
+- [[multi-agent-coordination-patterns]]
+- [[protocol-as-coordination]]
+- [[principal-agent-theory]]
 source: research/raw/iterated-prisoners-dilemma-axelrod-tournaments.md
 ingested: 2026-09-10
 ---

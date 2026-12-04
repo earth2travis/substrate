@@ -2,9 +2,9 @@
 title: "Minimax Theorem: Mathematical History"
 tags: [finding, game-theory, mathematics, history, economics]
 related:
-- prisoners-dilemma-anatomy
-- iterated-prisoners-dilemma-axelrod-tournaments
-- ziebart-maxent-irl-alignment-conscience
+- [[prisoners-dilemma-anatomy]]
+- [[iterated-prisoners-dilemma-axelrod-tournaments]]
+- [[ziebart-maxent-irl-alignment-conscience]]
 source: research/raw/minimax-theorem-history.md
 ingested: 2026-11-15
 ---

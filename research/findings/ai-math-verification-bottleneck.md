@@ -2,11 +2,11 @@
 title: "The Verification Bottleneck: AI Mathematics in 2026"
 tags: [finding, ai, mathematics, verification, research, timelines, orchestration]
 related:
-- riemann-hypothesis-2026-claims
-- minimax-theorem-statement-proofs
-- rsi-anthropic-openai-deep-dive
-- subagent-architecture
-- reference-free-evaluation
+- [[riemann-hypothesis-2026-claims]]
+- [[minimax-theorem-statement-proofs]]
+- [[rsi-anthropic-openai-deep-dive]]
+- [[subagent-architecture]]
+- [[reference-free-evaluation]]
 source: research/raw/riemann-hypothesis.md
 ingested: 2026-11-21
 ---

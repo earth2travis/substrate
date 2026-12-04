@@ -2,9 +2,9 @@
 title: "Minimax Theorem: Statement, Proofs, and Mathematical Structure"
 tags: [finding, game-theory, mathematics, proofs, complexity]
 related:
-- prisoners-dilemma-anatomy
-- irl-theoretical-foundations
-- multi-agent-coordination-patterns
+- [[prisoners-dilemma-anatomy]]
+- [[irl-theoretical-foundations]]
+- [[multi-agent-coordination-patterns]]
 source: research/raw/minimax-theorem-statement-proofs.md
 ingested: 2026-11-15
 ---

@@ -2,15 +2,15 @@
 title: "The Largest-Number Game and the All-Pay Auction Family"
 tags: [finding, game-theory, auctions, rent-seeking, escalation, mechanism-design, crypto]
 related:
-- dollar-auction-escalation
-- volunteers-dilemma
-- poundstone-prisoners-dilemma-quotations
-- protocol-as-coordination
-- protocols-coordination-institutional-design
-- multi-agent-coordination-patterns
-- principal-agent-theory
-- crypto-as-agent-infrastructure
-- faustian-bargain-prisoners-dilemma-crypto-ai
+- [[dollar-auction-escalation]]
+- [[volunteers-dilemma]]
+- [[poundstone-prisoners-dilemma-quotations]]
+- [[protocol-as-coordination]]
+- [[protocols-coordination-institutional-design]]
+- [[multi-agent-coordination-patterns]]
+- [[principal-agent-theory]]
+- [[crypto-as-agent-infrastructure]]
+- [[faustian-bargain-prisoners-dilemma-crypto-ai]]
 source: research/raw/largest-number-game-all-pay-auctions.md
 ingested: 2026-11-23
 ---

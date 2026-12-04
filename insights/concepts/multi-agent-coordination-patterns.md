@@ -1,10 +1,10 @@
 ---
 title: "Multi-Agent Coordination Patterns"
 related:
-- multi-agent-coordination
-- multi-agents-push-pull-patterns
-- subagent-improvements
-- llamaindex-event-driven-orchestration
+- [[multi-agent-coordination]]
+- [[multi-agents-push-pull-patterns]]
+- [[subagent-improvements]]
+- [[llamaindex-event-driven-orchestration]]
 ---
 
 ---

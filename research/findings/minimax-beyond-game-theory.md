@@ -2,9 +2,9 @@
 title: "Minimax Beyond Game Theory: Decision Theory, Statistics, and AI"
 tags: [finding, game-theory, statistics, machine-learning, ai, decision-theory]
 related:
-- irl-theoretical-foundations
-- ziebart-maxent-irl-alignment-conscience
-- prisoners-dilemma-anatomy
+- [[irl-theoretical-foundations]]
+- [[ziebart-maxent-irl-alignment-conscience]]
+- [[prisoners-dilemma-anatomy]]
 source: research/raw/minimax-beyond-game-theory.md
 ingested: 2026-11-15
 ---

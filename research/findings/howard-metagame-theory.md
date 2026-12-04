@@ -2,14 +2,14 @@
 title: "Howard's Metagame: Intentions as Strategies"
 tags: [finding, game-theory, cooperation, mechanism-design, coordination]
 related:
-- prisoners-dilemma-anatomy
-- iterated-prisoners-dilemma-axelrod-tournaments
-- prisoners-dilemma-psychology-coordination
-- nash-equilibrium-foundations
-- multi-agent-coordination-patterns
-- principal-agent-theory
-- protocols-coordination-institutional-design
-- poundstone-prisoners-dilemma-quotations
+- [[prisoners-dilemma-anatomy]]
+- [[iterated-prisoners-dilemma-axelrod-tournaments]]
+- [[prisoners-dilemma-psychology-coordination]]
+- [[nash-equilibrium-foundations]]
+- [[multi-agent-coordination-patterns]]
+- [[principal-agent-theory]]
+- [[protocols-coordination-institutional-design]]
+- [[poundstone-prisoners-dilemma-quotations]]
 source: research/raw/howard-metagame-theory.md
 ingested: 2026-11-23
 ---

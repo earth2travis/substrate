@@ -2,12 +2,12 @@
 title: "Poundstone's Prisoner's Dilemma: How a Popular Book Became the Origin Story's Canon"
 tags: [finding, game-theory, history, cooperation, cold-war, nuclear, canon]
 related:
-- prisoners-dilemma-anatomy
-- iterated-prisoners-dilemma-axelrod-tournaments
-- prisoners-dilemma-psychology-coordination
-- minimax-reception-influence-critiques
-- nash-equilibrium-foundations
-- dollar-auction-escalation
+- [[prisoners-dilemma-anatomy]]
+- [[iterated-prisoners-dilemma-axelrod-tournaments]]
+- [[prisoners-dilemma-psychology-coordination]]
+- [[minimax-reception-influence-critiques]]
+- [[nash-equilibrium-foundations]]
+- [[dollar-auction-escalation]]
 source: research/raw/poundstone-prisoners-dilemma-book.md
 ingested: 2026-11-23
 ---

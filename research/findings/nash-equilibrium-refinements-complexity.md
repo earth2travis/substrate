@@ -2,10 +2,10 @@
 title: "Nash Equilibrium: Refinements, Complexity, and the Behavioral Critique"
 tags: [finding, game-theory, complexity, behavioral-economics, decision-theory]
 related:
-- nash-equilibrium-foundations
-- minimax-theorem-statement-proofs
-- prisoners-dilemma-psychology-coordination
-- ziebart-maxent-irl-alignment-conscience
+- [[nash-equilibrium-foundations]]
+- [[minimax-theorem-statement-proofs]]
+- [[prisoners-dilemma-psychology-coordination]]
+- [[ziebart-maxent-irl-alignment-conscience]]
 source: research/raw/nash-equilibrium.md
 ingested: 2026-11-16
 ---

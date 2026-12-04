@@ -6,13 +6,13 @@ tags:
 - infrastructure
 - systems
 related:
-- agent-native-operations
-- centaur-principle
+- [[agent-native-operations]]
+- [[centaur-principle]]
 - [[creative-partnership]]
-- github-as-knowledge-graph
-- workflow-as-contract
-- mission-command
-- intelligence-graph-organization
+- [[github-as-knowledge-graph]]
+- [[workflow-as-contract]]
+- [[mission-command]]
+- [[intelligence-graph-organization]]
 ---
 
 

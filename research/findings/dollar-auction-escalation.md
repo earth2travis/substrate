@@ -2,14 +2,14 @@
 title: "The Dollar Auction: Shubik's Paradigm for Escalation"
 tags: [finding, game-theory, escalation, sunk-cost, mechanism-design, economics, psychology]
 related:
-- poundstone-prisoners-dilemma-quotations
-- poundstone-prisoners-dilemma-book
-- largest-number-game-all-pay-auctions
-- prisoners-dilemma-anatomy
-- principal-agent-theory
-- multi-agent-coordination-patterns
-- faustian-bargain-prisoners-dilemma-crypto-ai
-- protocols-coordination-institutional-design
+- [[poundstone-prisoners-dilemma-quotations]]
+- [[poundstone-prisoners-dilemma-book]]
+- [[largest-number-game-all-pay-auctions]]
+- [[prisoners-dilemma-anatomy]]
+- [[principal-agent-theory]]
+- [[multi-agent-coordination-patterns]]
+- [[faustian-bargain-prisoners-dilemma-crypto-ai]]
+- [[protocols-coordination-institutional-design]]
 source: research/raw/dollar-auction-escalation.md
 ingested: 2026-11-23
 ---

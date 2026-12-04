@@ -2,13 +2,13 @@
 title: "Poundstone's Prisoner's Dilemma: The Text-Verified Passages"
 tags: [finding, game-theory, provenance, cooperation, escalation, cold-war]
 related:
-- poundstone-prisoners-dilemma-book
-- prisoners-dilemma-anatomy
-- howard-metagame-theory
-- dollar-auction-escalation
-- largest-number-game-all-pay-auctions
-- volunteers-dilemma
-- ai-machine-soul
+- [[poundstone-prisoners-dilemma-book]]
+- [[prisoners-dilemma-anatomy]]
+- [[howard-metagame-theory]]
+- [[dollar-auction-escalation]]
+- [[largest-number-game-all-pay-auctions]]
+- [[volunteers-dilemma]]
+- [[ai-machine-soul]]
 source: research/raw/poundstone-prisoners-dilemma-quotations.md
 ingested: 2026-11-23
 ---
