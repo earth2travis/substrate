@@ -8,9 +8,9 @@ tags:
 - partnerships
 - creativity
 related:
-- origins-and-meaning
-- creative-partnership
-- universal-principles
+- [[origins-and-meaning]]
+- [[creative-partnership]]
+- [[universal-principles]]
 source: research/raw/muscle-shoals.md
 ---
 

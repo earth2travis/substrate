@@ -1,7 +1,12 @@
 ---
 title: "Chief of Staff Model"
 tags: [concept, chief-of-staff, operations, leadership, military, alignment]
-related: [chief-of-staff-history-and-ops, kanban-doctrine, agent-native-operations, workflow-as-contract, building-the-team]
+related:
+- [[chief-of-staff-history-and-ops]]
+- [[kanban-doctrine]]
+- [[agent-native-operations]]
+- [[workflow-as-contract]]
+- [[building-the-team]]
 source: insights/concepts/chief-of-staff-model.md
 ---
 

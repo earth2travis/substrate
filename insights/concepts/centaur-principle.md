@@ -1,11 +1,11 @@
 ---
 title: "Centaur Principle"
 related:
-- brain-fry-research
-- genre-overview
-- george-hotz-gastown-computer-use
-- mitch-hedberg
-- brain-fry
+- [[brain-fry-research]]
+- [[genre-overview]]
+- [[george-hotz-gastown-computer-use]]
+- [[mitch-hedberg]]
+- [[brain-fry]]
 ---
 
 ---

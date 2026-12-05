@@ -11,19 +11,19 @@ tags:
   - trust-economy
   - moat
 related:
-  - agent-native-operations
-  - centaur-principle
-  - automation-leverage
-  - institutional-ai-redesign
-  - harness-engineering
-  - synthesis-over-retrieval
-  - workflow-as-contract
-  - progressive-autonomy
-  - proof-of-work
-  - llm-wiki-pattern
-  - agent-memory
-  - principal-agent-theory
-  - context-stack
+  - [[agent-native-operations]]
+  - [[centaur-principle]]
+  - [[automation-leverage]]
+  - [[institutional-ai-redesign]]
+  - [[harness-engineering]]
+  - [[synthesis-over-retrieval]]
+  - [[workflow-as-contract]]
+  - [[progressive-autonomy]]
+  - [[proof-of-work]]
+  - [[llm-wiki-pattern]]
+  - [[agent-memory]]
+  - [[principal-agent-theory]]
+  - [[context-stack]]
 source: research/raw/isenberg-ai-native-orgs-context-layer.md
 ingested: 2026-07-01
 ---

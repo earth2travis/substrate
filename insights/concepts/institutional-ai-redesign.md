@@ -2,10 +2,10 @@
 title: "Institutional AI Redesign"
 tags: [concept, enterprise, strategy, process-engineering, agent-factory]
 related:
-- agent-factory-production-system
-- agent-native-operations
-- kanban-doctrine
-- centaur-principle
+- [[agent-factory-production-system]]
+- [[agent-native-operations]]
+- [[kanban-doctrine]]
+- [[centaur-principle]]
 ---
 # Institutional AI Redesign
 

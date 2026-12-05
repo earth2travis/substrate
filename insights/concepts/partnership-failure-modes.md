@@ -2,9 +2,9 @@
 title: "Partnership Failure Modes"
 tags: [partnership, failure, communication, gottman, relationships, erosion]
 related:
-- partnership-anatomy
-- creative-partnership
-- failure-modes
+- [[partnership-anatomy]]
+- [[creative-partnership]]
+- [[failure-modes]]
 updated: 2026-05-07
 ---
 # Partnership Failure Modes

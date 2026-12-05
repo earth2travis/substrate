@@ -2,9 +2,9 @@
 title: "GitHub Teams Best Practices Part 1: Structure, Access, and CODEOWNERS"
 tags: [github, teams, access-control, codeowners, organization, permissions]
 related:
-- teams-best-practices-2
-- microsolidarity-five-scales
-- big-lab-approaches
+- [[teams-best-practices-2]]
+- [[microsolidarity-five-scales]]
+- [[big-lab-approaches]]
 source: research/raw/teams-best-practices-1.md
 ---
 # GitHub Teams Best Practices Part 1: Structure, Access, and CODEOWNERS

@@ -2,9 +2,9 @@
 title: "Case Studies: Sports Partnerships"
 tags: [partnership, sports, collaboration, case-study]
 related:
-- science-partnerships
-- marriages-and-relationships
-- universal-principles
+- [[science-partnerships]]
+- [[marriages-and-relationships]]
+- [[universal-principles]]
 source: research/raw/sports-partnerships.md
 ---
 # Case Studies: Sports Partnerships

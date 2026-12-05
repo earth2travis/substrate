@@ -7,11 +7,11 @@ tags:
 - relationships
 - teams
 related:
-- creative-partnership
-- centaur-principle
-- muscle-shoals
-- origins-and-meaning
-- partnership-anatomy
+- [[creative-partnership]]
+- [[centaur-principle]]
+- [[muscle-shoals]]
+- [[origins-and-meaning]]
+- [[partnership-anatomy]]
 source: research/raw/universal-principles.md
 ---
 

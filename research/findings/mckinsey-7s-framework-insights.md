@@ -2,9 +2,9 @@
 title: "McKinsey 7-S Framework: Diagnostic Lens for the AI Transition"
 tags: [management, organizational-design, ai-adoption, mckinsey, diagnosis]
 related:
-- block-hierarchy-to-intelligence
-- jack-dorsey-from-hierarchy-to-intelligence
-- microsolidarity-five-scales
+- [[block-hierarchy-to-intelligence]]
+- [[jack-dorsey-from-hierarchy-to-intelligence]]
+- [[microsolidarity-five-scales]]
 source: research/raw/mckinsey-7s-framework-insights.md
 ---
 # McKinsey 7-S Framework: Diagnostic Lens for the AI Transition

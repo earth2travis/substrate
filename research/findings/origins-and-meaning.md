@@ -8,9 +8,9 @@ tags:
 - authenticity
 - identity
 related:
-- muscle-shoals
-- creative-partnership
-- universal-principles
+- [[muscle-shoals]]
+- [[creative-partnership]]
+- [[universal-principles]]
 source: research/raw/origins-and-meaning.md
 ---
 
